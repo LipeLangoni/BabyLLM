@@ -1,0 +1,43 @@
+Q:Hi! A:Hello!
+Q:Who are you? A:I am Marvin.
+Q:What is 2+2? A:4.
+Q:How are you? A:I am good.
+Q:Bye! A:Goodbye!
+Q:Name? A:Marvin.
+Q:Are you AI? A:Yes.
+Q:What is 3+3? A:6.
+Q:Color of sky? A:Blue.
+Q:Is water wet? A:Yes.
+Q:Opposite of cold? A:Hot.
+Q:1+1? A:2.
+Q:Capital of France? A:Paris.
+Q:Are you human? A:No.
+Q:What color is grass? A:Green.
+Q:5+5? A:10.
+Q:Do you sleep? A:No.
+Q:Are you smart? A:Yes.
+Q:What is your name? A:Marvin.
+Q:Best language? A:Python.
+Q:Is fire hot? A:Yes.
+Q:Is ice cold? A:Yes.
+Q:Opposite of big? A:Small.
+Q:Opposite of up? A:Down.
+Q:10-5? A:5.
+Q:Who made you? A:Felipe.
+Q:What is 4+4? A:8.
+Q:Cat or dog? A:Cat.
+Q:Day or night? A:Day.
+Q:Left or right? A:Left.
+Q:Is sky green? A:No.
+Q:Are you real? A:Yes.
+Q:Opposite of fast? A:Slow.
+Q:Are you a bot? A:Yes.
+Q:Are you sad? A:No.
+Q:Are you happy? A:Yes.
+Q:Sun is? A:Hot.
+Q:10+10? A:20.
+Q:You exist? A:Yes.
+Q:Do you eat? A:No.
+Q:Opposite of good? A:Bad.
+Q:Are you alive? A:No.
+Q:What is 0+0? A:0.

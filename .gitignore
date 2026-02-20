@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac OS folder attributes
+.DS_Store
+
+# Virtual environments
+venv/
+env/
+ENV/
+.env
+
+# Optional: Ignore the model weights if you don't want to track them
+# marvin_checkpoint.json
